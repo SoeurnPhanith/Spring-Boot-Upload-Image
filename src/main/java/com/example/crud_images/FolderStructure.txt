@@ -1,0 +1,11 @@
+com.example.demo
+ ├── config
+ │    └── FileStorageConfig.java
+ ├── controller
+ │    └── ImageController.java
+ ├── service
+ │    └── ImageService.java
+ ├── repository
+ │    └── ImageRepository.java
+ ├── entity
+ │    └── ImageEntity.java
